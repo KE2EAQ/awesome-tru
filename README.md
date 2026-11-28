@@ -1,12 +1,8 @@
-# awesome-tru
-A curated list of TRU blockchain tools, wallets, nodes, miners, SDKs, explorers, documentation, and ecosystem projects.
-
-
 # Awesome TRU
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of tools, wallets, nodes, miners, explorers, SDKs, documentation, and applications for the **TRU (Tokenized Real Utility) blockchain**.
+A curated collection of tools, wallets, nodes, miners, mining pools, explorers, developer resources, social channels, and applications for the **TRU (Tokenized Real Utility) blockchain**.
 
 **Website:** https://tokenizedrealutility.com  
 **GitHub:** https://github.com/TokenizedRealUtility
@@ -14,10 +10,11 @@ A curated collection of tools, wallets, nodes, miners, explorers, SDKs, document
 ## Contents
 
 - [Official Resources](#official-resources)
+- [Community and Social Media](#community-and-social-media)
 - [Blockchain Explorers](#blockchain-explorers)
 - [Nodes and Deployment](#nodes-and-deployment)
 - [Wallets and Toolboxes](#wallets-and-toolboxes)
-- [Mining](#mining)
+- [Mining and Mining Pools](#mining-and-mining-pools)
 - [Developer Tools and SDKs](#developer-tools-and-sdks)
 - [AI and Token Evolution](#ai-and-token-evolution)
 - [Marketplaces and Applications](#marketplaces-and-applications)
@@ -26,59 +23,25 @@ A curated collection of tools, wallets, nodes, miners, explorers, SDKs, document
 
 ## Official Resources
 
-- [TRU Website](https://tokenizedrealutility.com/) - Official project website.
-- [TRU GitHub Organization](https://github.com/TokenizedRealUtility) - Official source repositories.
-- [Developer Playground](https://tokenizedrealutility.com/developers/) - API examples and developer resources.
+- [TRU Website](https://tokenizedrealutility.com/) - Official TRU project website.
+- [TRU GitHub Organization](https://github.com/TokenizedRealUtility) - Official source code and project repositories.
+- [TRU Developer Playground](https://tokenizedrealutility.com/developers/) - Developer resources, API examples, and blockchain tools.
+
+## Community and Social Media
+
+- [TRU Telegram](https://t.me/TRUBLOC) - TRU community Telegram channel.
+- [TRU on X](https://x.com/TRUBLOCKCHAIN) - TRU blockchain social media updates.
+- [TRU Initial Announcement](https://t.co/uY6CTVoKkr) - Initial TRU blockchain announcement.
 
 ## Blockchain Explorers
 
 - [TRU Mainnet Explorer](https://tokenizedrealutility.com/explorer.html) - Explore blocks, transactions, addresses, and tokens.
-- [TRU Atlas Explorer](https://github.com/TokenizedRealUtility/TRU-Atlas-Explorer) - TRU blockchain explorer.
+- [TRU Atlas Explorer](https://github.com/TokenizedRealUtility/TRU-Atlas-Explorer) - TRU blockchain explorer project.
 
 ## Nodes and Deployment
 
-- [TRU Core](https://github.com/TokenizedRealUtility/TRU-Core) - Full node, blockchain protocol, wallet, and CLI.
-- [TRU Docker](https://github.com/TokenizedRealUtility/TRU-DOCKER) - Docker deployment resources.
-
-## Wallets and Toolboxes
-
-- [TRU Web Toolbox](https://tokenizedrealutility.com/wallet.html) - Browser-based wallet and asset tools.
-- [TRU Core Wallet](https://github.com/TokenizedRealUtility/TRU-Core) - Native wallet and command-line functionality.
-
-## Mining
-
-- [TRU Core](https://github.com/TokenizedRealUtility/TRU-Core) - Mining support in the core project.
-- [PowGrid](https://tru.powgrid.xyz/) - Independent TRU mining pool.
-
-## Developer Tools and SDKs
-
-- [TRU SDK](https://github.com/TokenizedRealUtility/TRU-SDK) - TypeScript and JavaScript developer SDK.
-- [Developer Playground](https://tokenizedrealutility.com/developers/) - API examples and blockchain inspection.
-
-## AI and Token Evolution
-
-- [Token Evolution AI](https://github.com/TokenizedRealUtility/Token-Evolution-Ai) - AI-assisted token evolution resources.
-- [TRU Core](https://github.com/TokenizedRealUtility/TRU-Core) - Core blockchain and AI integration functionality.
-
-## Marketplaces and Applications
-
-- [TRU Marketplace](https://market.tokenizedrealutility.com/) - Digital asset marketplace.
-
-## Documentation
-
-- [TRU Core Documentation](https://github.com/TokenizedRealUtility/TRU-Core) - Core source and documentation.
-- [TRU Developer Playground](https://tokenizedrealutility.com/developers/) - Developer resources.
-
-## Contributing
-
-Contributions are welcome!
-
-- Submit a pull request to add a useful TRU resource.
-- Verify that links work.
-- Include a short, factual description.
-- Identify independent projects accurately.
-- Keep entries alphabetized within categories.
-- Do not submit spam or referral links.
+- [TRU Core](https://github.com/TokenizedRealUtility/TRU-Core) - TRU blockchain core software, full node, wallet, and command-line tools.
+- [TRU Docker](https://github
 
 ## Disclaimer
 
