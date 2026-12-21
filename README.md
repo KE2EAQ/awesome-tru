@@ -18,7 +18,6 @@ A curated collection of tools, wallets, nodes, miners, mining pools, explorers, 
 - [Developer Tools and SDKs](#developer-tools-and-sdks)
 - [AI and Token Evolution](#ai-and-token-evolution)
 - [Marketplaces and Applications](#marketplaces-and-applications)
-- [Games](#games)
 - [Exchanges and Swaps](#exchanges-and-swaps)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
@@ -80,10 +79,6 @@ A curated collection of tools, wallets, nodes, miners, mining pools, explorers, 
 ## Exchanges and Swaps
 
 - [TRUSWAP v1.3.0](https://github.com/PoWGrid/TRUSWAP/releases/tag/v1.3.0) — `github.com/PoWGrid/TRUSWAP` — P2P cross-chain atomic swap engine for TRU and Base USDC, using HTLC and SPV Mesh.
-
-## Games
-
-- [TRU Arcade](https://tokenizedrealutility.com/arcade/) — Browser-based TRU ecosystem arcade games and gaming hub.
 
 ## Documentation
 
