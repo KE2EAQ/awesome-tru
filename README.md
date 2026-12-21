@@ -53,6 +53,7 @@ A curated collection of tools, wallets, nodes, miners, mining pools, explorers, 
 ## Mining and Mining Pools
 
 - [TRU Core](https://github.com/TokenizedRealUtility/TRU-Core) — `github.com/TokenizedRealUtility/TRU-Core` — TRU node software with mining support.
+- [21e8 TRU Multi-GPU Miner](https://github.com/TokenizedRealUtility/21e8_TRU_Miner-GPU) — `github.com/TokenizedRealUtility/21e8_TRU_Miner-GPU` — Multi-GPU-compatible miner for the TRU blockchain.
 - [NeroMesh](https://tru.neromesh.space/) — `tru.neromesh.space` — TRU mining through the NeroMesh worker network.
 - [PowGrid Mining Pool](https://tru.powgrid.xyz/) — `tru.powgrid.xyz` — Independent mining pool for TRU.
 
